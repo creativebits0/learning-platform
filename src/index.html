@@ -9,371 +9,396 @@
 
 </head>
 
-<body class="bg-orange-50">
-    <header class="sticky top-0 z-50 bg-white shadow-sm px-10 lg:px-20 py-4">
+<body class="bg-white">
+    <div class="relative">
+        <div class="absolute top-0 h-[620px] md:h-[700px] w-full -z-40">
+            <svg class="w-full h-full" viewBox="0 0 1440 700" preserveAspectRatio="none"
+                xmlns="http://www.w3.org/2000/svg">
+                <polygon points="0,0 1440,0 1440,240 0,700" fill="#FFFDF5" />
+            </svg>
+        </div>
+        <header class="sticky top-0 z-50 bg-white shadow-sm px-10 lg:px-20 py-4">
 
-        <div class="md:max-w-6xl md:m-auto flex justify-between items-center">
+            <div class="md:max-w-6xl md:m-auto flex justify-between items-center">
 
-            <h2 class="logo font-bold text-3xl text-cyan-600">Edu<span class="text-amber-400">com.</span></h2>
+                <h2 class="logo font-bold text-3xl text-cyan-600 text-shadow-sm text-shadow-cyan-300">Edu
+                    <span class="text-amber-400">com.</span></h2>
 
-            <nav class="hidden lg:block">
-                <ul class="flex gap-10 justify-between text-lg text-gray-800 font-semibold">
-                    <li><a href="#hero" class="hover:text-cyan-700 transition">Home</a></li>
-                    <li><a href="#courses" class="hover:text-cyan-700 transition">Courses</a></li>
-                    <li><a href="#teacher" class="hover:text-cyan-700 transition">Teacher</a></li>
-                    <li><a href="#experience" class="hover:text-cyan-700 transition">Contact</a></li>
+                <nav class="hidden lg:block">
+                    <ul class="flex gap-10 justify-between text-lg text-gray-800 font-semibold">
+                        <li><a href="#hero" class="hover:text-cyan-700 ">Home</a></li>
+                        <li><a href="#courses" class="hover:text-cyan-700 ">Courses <i class="fa-solid fa-angle-down"></i></a></li>
+                        <li><a href="#teacher" class="hover:text-cyan-700 ">Teacher</a></li>
+                        <li><a href="#experience" class="hover:text-cyan-700 ">Contact</a></li>
+                    </ul>
+                </nav>
+                <button
+                    class="hidden lg:block bg-blue-500 text-white px-4 pt-1.5 pb-2.5 rounded-4xl text-sm shadow-md shadow-zinc-600">Sign
+                    In <i class="fa-solid fa-arrow-right text-[0.8rem]"></i>
+                </button>
+
+                <button id="menu-btn" class="lg:hidden text-cyan-600 focus:outline-none text-2xl ">☰</button>
+            </div>
+
+            <nav id="mobile-menu" class="hidden lg:hidden mt-4 pb-2">
+                <ul class="flex flex-col gap-3 pt-3 font-sm text-slate-600 font-semibold">
+                    <li><a href="#hero"
+                            class="block border-b-2 border-transparent hover:text-cyan-700 hover:border-cyan-400 hover:rounded-b-md">Home</a>
+                    </li>
+                    <li><a href="#courses"
+                            class="block border-b-2 border-transparent hover:text-cyan-700 hover:border-cyan-400 hover:rounded-b-md">Courses <i class="fa-solid fa-angle-down"></i></a>
+                    </li>
+                    <li><a href="#teacher"
+                            class="block border-b-2 border-transparent hover:text-cyan-700 hover:border-cyan-400 hover:rounded-b-md">Teacher</a>
+                    </li>
+                    <li><a href="#contact"
+                            class="block border-b-2 border-transparent hover:text-cyan-700 hover:border-cyan-400 hover:rounded-b-md">Contact</a>
+                    </li>
+                    <li>
+                        <button
+                            class="w-full bg-blue-500 text-white px-4 pt-1.5 pb-2.5 rounded-4xl text-sm shadow-md shadow-zinc-600">Sign
+                            In <i class="fa-solid fa-arrow-right text-[0.8rem]"></i>
+                        </button>
+                    </li>
                 </ul>
             </nav>
-            <button class="hidden lg:block bg-blue-500 text-white px-4 pt-1.5 pb-2.5 rounded-4xl text-sm">Sign In <i
-                    class="fa-solid fa-arrow-right text-[0.8rem]"></i>
-            </button>
-    
-            <button id="menu-btn" class="lg:hidden text-cyan-600 focus:outline-none text-2xl">☰</button>
-        </div>
+        </header>
 
-        <nav id="mobile-menu" class="hidden lg:hidden mt-4 pb-2">
-            <ul class="flex flex-col gap-3 pt-3 font-sm text-slate-600 font-semibold">
-                <li><a href="#hero"
-                        class="block border-b-2 border-transparent hover:text-cyan-700 hover:border-cyan-400 hover:rounded-b-md">Home</a>
-                </li>
-                <li><a href="#about"
-                        class="block border-b-2 border-transparent hover:text-cyan-700 hover:border-cyan-400 hover:rounded-b-md">About</a>
-                </li>
-                <li><a href="#skills"
-                        class="block border-b-2 border-transparent hover:text-cyan-700 hover:border-cyan-400 hover:rounded-b-md">Skills</a>
-                </li>
-                <li><a href="#experience"
-                        class="block border-b-2 border-transparent hover:text-cyan-700 hover:border-cyan-400 hover:rounded-b-md">Experience</a>
-                </li>
-                <li><a href="#services"
-                        class="block border-b-2 border-transparent hover:text-cyan-700 hover:border-cyan-400 hover:rounded-b-md">Services</a>
-                </li>
-                <li><a href="#blog"
-                        class="block border-b-2 border-transparent hover:text-cyan-700 hover:border-cyan-400 hover:rounded-b-md">Blog</a>
-                </li>
-                <li><a href="#contact"
-                        class="block border-b-2 border-transparent hover:text-cyan-700 hover:border-cyan-400 hover:rounded-b-md">Contact</a>
-                </li>
-                <li>
-                    <button class="w-full bg-blue-500 text-white px-4 pt-1.5 pb-2.5 rounded-4xl text-sm">Sign
-                        In <i class="fa-solid fa-arrow-right text-[0.8rem]"></i>
-                    </button>
-                </li>
-            </ul>
-        </nav>
-    </header>
+        <main class="md:max-w-7xl md:m-auto px-[30px] py-10 relative">
+            <section id="hero" class="mt-5 px-6 max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-2 lg:gap-6 items-center">
 
-    <main class="md:max-w-7xl md:m-auto px-[30px] py-10">
-      
-        <section id="hero" class="mt-10 px-6 max-w-6xl mx-auto">
-            <div class="grid md:grid-cols-2 lg:gap-6 items-center">
+                    <div class="grid gap-6 text-center md:text-left">
+                        <div class="relative inline-block">
+                            <!-- 3stripes -->
+                            <svg class="absolute -top-6 left-6 md:-left-4 w-12 h-12 text-amber-400" viewBox="0 0 40 40"
+                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 28L8 32" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                                <path d="M14 20H8" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                                <path d="M20 14V8" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                            </svg>
 
-                <div class="grid gap-6 text-center md:text-left">
-                    <div class="relative inline-block">
-                        <!-- 3stripes -->
-                        <svg class="absolute -top-6 left-6 md:-left-4 w-12 h-12 text-amber-400" viewBox="0 0 40 40"
-                            fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M12 28L8 32" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
-                            <path d="M14 20H8" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
-                            <path d="M20 14V8" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
-                        </svg>
+                            <h1 class="text-4xl lg:text-5xl font-bold text-slate-900 leading-tight">
+                                A New Way of<br>Digital Literacy
+                            </h1>
 
-                        <h1 class="text-4xl lg:text-5xl font-bold text-slate-900 leading-tight">
-                            A New Way of<br>Digital Literacy
-                        </h1>
+                            <!-- underline-->
+                            <svg class="absolute left-0 md:-left-6 lg:-left-24 -bottom-3 w-full h-4 text-amber-400"
+                                viewBox="0 0 300 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M2 15C100 2 200 2 298 12" stroke="currentColor" stroke-width="4"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </div>
 
-                        <!-- underline-->
-                        <svg class="absolute left-0 md:-left-6 lg:-left-24 -bottom-3 w-full h-4 text-amber-400"
-                            viewBox="0 0 300 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M2 15C100 2 200 2 298 12" stroke="currentColor" stroke-width="4"
-                                stroke-linecap="round" />
-                        </svg>
+                        <p class="text-slate-600 text-sm md:text-base max-w-md">
+                            A solution for easy and flexible online learning. You can study anywhere through this
+                            platform.
+                        </p>
+
+                        <!-- Buttons -->
+                        <div class="flex items-center gap-4 justify-center md:justify-start">
+                            <button
+                                class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-2.5 rounded-full text-sm font-semibold shadow-md shadow-zinc-600">Get
+                                Started</button>
+                            <i
+                                class="fa-solid fa-circle-play text-4xl text-amber-400 cursor-pointer hover:opacity-90 "></i>
+                        </div>
+
+                        <div class="flex flex-wrap items-center justify-center md:justify-start gap-6 pt-2">
+                            <div class="flex items-center gap-2 text-xs md:text-sm font-medium text-slate-700">
+                                <i class="fa-solid fa-circle-check text-cyan-600 text-base"></i>
+                                <span>Experienced mentor</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-xs md:text-sm font-medium text-slate-700">
+                                <i class="fa-solid fa-circle-check text-cyan-600 text-base"></i>
+                                <span>Quality Videos</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-xs md:text-sm font-medium text-slate-700">
+                                <i class="fa-solid fa-circle-check text-cyan-600 text-base"></i>
+                                <span>Affordable Prices</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- image -->
+
+                    <div class=" mt-10 md:mt-0 mx-auto md:w-[380px] lg:w-[480px]">
+                        <img src="assets/images/up-pic.png" alt="Student studying books"
+                            class="w-full h-auto object-contain">
                     </div>
 
-                    <p class="text-slate-600 text-sm md:text-base max-w-md">
-                        A solution for easy and flexible online learning. You can study anywhere through this platform.
-                    </p>
+                </div>
+            </section>
+            <!-- partnership platforms -->
+            <section id="partnership" class="mt-5 px-6 mx-auto ">
+                <div
+                    class="bg-white p-6 rounded-2xl shadow-xl shadow-zinc-300 grid grid-cols-2 md:grid-cols-4 gap-6 max-w-6xl mx-auto justify-items-center items-center">
+                    <img src="assets/images/udemy.png" alt="udemy" class="w-[100px] lg:w-[150px] pt-2">
+                    <img src="assets/images/coursera.png" alt="coursera" class="w-[100px] lg:w-[150px] p-2">
+                    <img src="assets/images/fb.png" alt="facebook" class="w-[100px] lg:w-[150px] pt-2">
+                    <img src="assets/images/google.png" alt="google" class="w-[100px] lg:w-[150px] p-2">
+                </div>
+            </section>
 
-                    <!-- Buttons -->
-                    <div class="flex items-center gap-4 justify-center md:justify-start">
+            <!-- How is work -->
+            <section class="mt-30 px-6 max-w-6xl mx-auto grid justify-center">
+                <h2 class="text-center font-bold text-4xl my-[20px]">How is work</h2>
+
+                <div class="grid text-center grid-cols md:grid-cols-2 lg:grid-cols-4 gap-6 mt-10">
+                    <div class="card bg-blue-100 rounded-4xl p-[15px]  shadow-xl shadow-zinc-300">
+                        <div
+                            class="w-14 h-14 mx-auto mb-4 rounded-full bg-blue-300 flex items-center justify-center shadow-md shadow-zinc-600">
+                            <i class="fa-solid fa-list-check text-3xl text-white"></i>
+                        </div>
+                        <h2 class="font-bold my-[5px]">Set Your Plan</h2>
+                        <p class="text-gray-700">We always stay organized for what we want to teach for people. It is
+                            always
+                            good.</p>
+                    </div>
+                    <div class="card bg-amber-50 rounded-4xl p-[15px]  shadow-xl shadow-zinc-300">
+                        <div
+                            class="w-14 h-14 mx-auto mb-4 rounded-full bg-amber-400 flex items-center justify-center shadow-md shadow-zinc-600">
+                            <i class="fa-solid fa-magnifying-glass-plus text-3xl text-white"></i>
+                        </div>
+                        <h2 class="font-bold my-[5px]">Find Your Course</h2>
+                        <p class="text-gray-700">We always stay organized for what we want to teach for people. It is
+                            always
+                            good.</p>
+                    </div>
+                    <div class="card bg-gray-200 rounded-4xl p-[15px]  shadow-xl shadow-zinc-300">
+                        <div
+                            class="w-14 h-14 mx-auto mb-4 rounded-full bg-gray-600 flex items-center justify-center shadow-md shadow-zinc-600">
+                            <i class="fa-solid fa-book-open-reader text-3xl text-white"></i>
+                        </div>
+                        <h2 class="font-bold my-[5px]">Book Your Seat</h2>
+                        <p class="text-gray-700">We always stay organized for what we want to teach for people. It is
+                            always
+                            good.</p>
+                    </div>
+                    <div class="card bg-pink-100 rounded-4xl p-[15px]  shadow-xl shadow-zinc-300">
+                        <div
+                            class="w-14 h-14 mx-auto mb-4 rounded-full bg-pink-300 flex items-center justify-center shadow-md shadow-zinc-600">
+                            <i class="fa-solid fa-award text-3xl text-white"></i>
+                        </div>
+                        <h2 class="font-bold my-[5px]">Get Certificate</h2>
+                        <p class="text-gray-700">We always stay organized for what we want to teach for people. It is
+                            always
+                            good.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Access section -->
+            <section class=" mt-30 px-6 max-w-6xl mx-auto grid justify-center">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div class="relative w-80 h-80 mx-auto flex items-center justify-center">
+
+                        <div class="absolute bottom-4 w-72 h-44 bg-sky-100/80 rounded-full z-0"></div>
+
+                        <svg class="absolute -left-12 top-6 w-48 h-28 text-amber-400"
+                            viewBox="0 0 200 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M5 65 C 35 95, 55 85, 75 45 C 95 10, 125 10, 155 45" stroke="currentColor"
+                                stroke-width="4" stroke-linecap="round" />
+                        </svg>
+
+                        <img src="assets/images/down-pic.png" alt="girl pointing"
+                            class="relative z-20 w-64 lg:w-full  h-auto object-contain">
+
+                    </div>
+                    <div class="grid gap-2">
+                        <h2 class="text-center font-bold text-3xl lg:text-4xl my-[20px] md:text-left">Access to
+                            everything for everyone
+                        </h2>
+                        <p class="text-gray-600 text-center md:text-left">Easy secure access to digital learning
+                            resourses should be the status in the education.
+                        </p>
+                        <div class="grid grid-cols-2 items-center justify-between gap-4">
+                            <div class="flex items-center gap-2 text-[0.8rem]">
+                                <i class="fa-solid fa-circle-check text-cyan-600"></i>
+                                <p class=""> World-Class</p>
+                            </div>
+                            <div class="flex items-center gap-2 text-[0.8rem]">
+                                <i class="fa-solid fa-circle-check text-cyan-600"></i>
+                                <p class=""> Flexible</p>
+                            </div>
+                            <div class="flex items-center gap-2 text-[0.8rem]">
+                                <i class="fa-solid fa-circle-check text-cyan-600"></i>
+                                <p class=""> Affodable </p>
+                            </div>
+                            <div class="flex items-center gap-2 text-[0.8rem]">
+                                <i class="fa-solid fa-circle-check text-cyan-600"></i>
+                                <p class=""> Job-Relevant</p>
+                            </div>
+                        </div>
                         <button
-                            class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-2.5 rounded-full text-sm font-semibold shadow-md transition">Get
+                            class="bg-blue-400 text-white px-4 pt-2 pb-2.5 rounded-4xl text-sm max-w-[150px] shadow-md shadow-zinc-600">Get
                             Started</button>
-                        <i
-                            class="fa-solid fa-circle-play text-4xl text-amber-400 cursor-pointer hover:opacity-90 transition"></i>
                     </div>
+            </section>
 
-                    <div class="flex flex-wrap items-center justify-center md:justify-start gap-6 pt-2">
-                        <div class="flex items-center gap-2 text-xs md:text-sm font-medium text-slate-700">
-                            <i class="fa-solid fa-circle-check text-cyan-600 text-base"></i>
-                            <span>Experienced mentor</span>
-                        </div>
-                        <div class="flex items-center gap-2 text-xs md:text-sm font-medium text-slate-700">
-                            <i class="fa-solid fa-circle-check text-cyan-600 text-base"></i>
-                            <span>Quality Videos</span>
-                        </div>
-                        <div class="flex items-center gap-2 text-xs md:text-sm font-medium text-slate-700">
-                            <i class="fa-solid fa-circle-check text-cyan-600 text-base"></i>
-                            <span>Affordable Prices</span>
-                        </div>
+            <!-- Latest Course -->
+            <section class=" mt-30 px-6 max-w-6xl mx-auto grid justify-center">
+                <div class="grid gap-2 ">
+                    <h2 class="text-center font-bold text-4xl mt-[20px] md:text-left">Our Latest Courses</h2>
+                    <div class="flex flex-col md:flex-row justify-between items-center mb-10">
+                        <p class="text-gray-600 text-center md:text-left max-w-md">Choose from 500+ online video courses
+                            with new
+                            additions published every month.</p>
+                        <button
+                            class="bg-blue-400 text-white px-5 py-2.5 rounded-4xl text-sm font-semibold hover:bg-blue-500 mt-4 md:mt-0 shadow-md shadow-zinc-600">View
+                            More</button>
+
                     </div>
                 </div>
-                <!-- image -->
-
-                <div class="w-[280px] mt-10 md:mt-0 mx-auto md:w-[380px] lg:w-[450px]">
-                    <img src="assets/images/up-pic.png" alt="Student studying on stool with books"
-                        class="w-full h-auto object-contain">
-                </div>
-
-            </div>
-        </section>
-        <!-- partnership platforms -->
-        <section id="partnership" class="mt-10 px-6 mx-auto ">
-            <div
-                class="bg-white p-6 rounded-2xl shadow-sm grid grid-cols-2 md:grid-cols-4 gap-6 max-w-6xl mx-auto justify-items-center items-center">
-                <img src="assets/images/udemy.png" alt="udemy" class="w-[100px] pt-2">
-                <img src="assets/images/coursera.png" alt="coursera" class="w-[100px] p-2">
-                <img src="assets/images/fb.png" alt="facebook" class="w-[100px] pt-2">
-                <img src="assets/images/google.png" alt="google" class="w-[100px] p-2">
-            </div>
-        </section>
-
-        <!-- How is work -->
-        <section class=" mt-10 px-6 max-w-6xl mx-auto grid justify-center">
-            <h2 class="text-center font-bold text-4xl m-[20px]">How is work</h2>
-
-            <div class="grid text-center grid-cols md:grid-cols-2 lg:grid-cols-4 gap-6">
-                <div class="card bg-blue-100 rounded-4xl p-[15px] w-[250px] shadow-xl">
-                    <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-blue-300 flex items-center justify-center">
-                        <i class="fa-solid fa-list-check text-3xl text-white"></i>
-                    </div>
-                    <h2 class="font-bold my-[5px]">Set Your Plan</h2>
-                    <p class="text-gray-700">We always stay organized for what we want to teach for people. It is always
-                        good.</p>
-                </div>
-                <div class="card bg-amber-50 rounded-4xl p-[15px] w-[250px] shadow-xl">
-                    <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-amber-400 flex items-center justify-center">
-                        <i class="fa-solid fa-magnifying-glass-plus text-3xl text-white"></i>
-                    </div>
-                    <h2 class="font-bold my-[5px]">Find Your Course</h2>
-                    <p class="text-gray-700">We always stay organized for what we want to teach for people. It is always
-                        good.</p>
-                </div>
-                <div class="card bg-gray-200 rounded-4xl p-[15px] w-[250px] shadow-xl">
-                    <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-gray-600 flex items-center justify-center">
-                        <i class="fa-solid fa-book-open-reader text-3xl text-white"></i>
-                    </div>
-                    <h2 class="font-bold my-[5px]">Book Your Seat</h2>
-                    <p class="text-gray-700">We always stay organized for what we want to teach for people. It is always
-                        good.</p>
-                </div>
-                <div class="card bg-pink-100 rounded-4xl p-[15px] w-[250px] shadow-xl">
-                    <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-pink-300 flex items-center justify-center">
-                        <i class="fa-solid fa-award text-3xl text-white"></i>
-                    </div>
-                    <h2 class="font-bold my-[5px]">Get Certificate</h2>
-                    <p class="text-gray-700">We always stay organized for what we want to teach for people. It is always
-                        good.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Access section -->
-        <section class=" mt-10 px-6 max-w-6xl mx-auto grid justify-center">
-            <div class="grid md:grid-cols-2 gap-8 items-center">
-                <div class="relative w-80 h-80 mx-auto flex items-center justify-center">
-
-                    <div class="absolute bottom-4 w-72 h-44 bg-sky-100/80 rounded-full z-0"></div>
-
-                    <svg class="absolute -left-12 top-6 w-48 h-28 text-amber-400 z-10 pointer-events-none"
-                        viewBox="0 0 200 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M5 65 C 35 95, 55 85, 75 45 C 95 10, 125 10, 155 45" stroke="currentColor"
-                            stroke-width="4" stroke-linecap="round" />
-                    </svg>
-
-                    <img src="assets/images/down-pic.png" alt="Character with tablet"
-                        class="relative z-20 w-64 h-auto object-contain">
-
-                </div>
-                <div class="grid gap-4">
-                    <h2 class="text-center font-bold text-4xl m-[20px] md:text-left">Access to everything for everyone
-                    </h2>
-                    <p class="text-gray-600 text-center md:text-left">Easy secure access to digital learning resourses
-                        should be
-                        the status in the education.
-                    </p>
-                    <div class="grid grid-cols-2 items-center justify-between gap-4">
-                        <div class="flex items-center gap-2 text-[0.8rem]">
-                            <i class="fa-solid fa-circle-check text-cyan-600"></i>
-                            <p class=""> World-Class</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 justify-between gap-8 mt-2">
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden flex flex-col hover:shadow-lg ">
+                        <div class="bg-gray-200 flex justify-center items-center shadow-md">
+                            <img src="assets/images/ui.png" alt="" class="w-full h-[250px]">
                         </div>
-                        <div class="flex items-center gap-2 text-[0.8rem]">
-                            <i class="fa-solid fa-circle-check text-cyan-600"></i>
-                            <p class=""> Flexible</p>
-                        </div>
-                        <div class="flex items-center gap-2 text-[0.8rem]">
-                            <i class="fa-solid fa-circle-check text-cyan-600"></i>
-                            <p class=""> Affodable </p>
-                        </div>
-                        <div class="flex items-center gap-2 text-[0.8rem]">
-                            <i class="fa-solid fa-circle-check text-cyan-600"></i>
-                            <p class=""> Job-Relevant</p>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <p class="text-sm text-gray-500">UI/UX Courses</p>
+                                <h3 class="font-bold text-lg text-slate-800 mb-2"> courseFigma training for beginner to
+                                    pro
+                                </h3>
+                                <p class="text-[12px] text-gray-600"> 9h 20min . 14 Lessons</p>
+                            </div>
                         </div>
                     </div>
-                    <button class="bg-blue-400 text-white px-4 pt-2 pb-2.5 rounded-4xl text-sm max-w-[150px]">Get
-                        Started</button>
-                </div>
-        </section>
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden flex flex-col hover:shadow-lg ">
+                        <div class="bg-gray-200 flex justify-center items-center shadow-md">
+                            <img src="assets/images/coding.jfif" alt="" class="w-full h-[250px]">
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <p class="text-sm text-gray-500">UI/UX Courses</p>
+                                <h3 class="font-bold text-lg text-slate-800 mb-2"> courseFigma training for beginner to
+                                    pro
+                                </h3>
+                                <p class="text-[12px] text-gray-600"> 9h 20min . 14 Lessons</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden flex flex-col hover:shadow-lg ">
+                        <div class="bg-gray-200 flex justify-center items-center shadow-md">
+                            <img src="assets/images/digital.jfif" alt="" class="w-full h-[250px] ">
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <p class="text-sm text-gray-500">UI/UX Courses</p>
+                                <h3 class="font-bold text-lg text-slate-800 mb-2"> courseFigma training for beginner to
+                                    pro
+                                </h3>
+                                <p class="text-[12px] text-gray-600"> 9h 20min . 14 Lessons</p>
+                            </div>
+                        </div>
+                    </div>
 
-        <!-- Latest Course -->
-        <section class=" mt-10 px-6 max-w-6xl mx-auto grid justify-center">
-            <div class="grid gap-4">
-                <h2 class="text-center font-bold text-3xl m-[20px] md:text-left">Our Latest Courses</h2>
+                </div>
+
+            </section>
+            <!-- client review -->
+
+            <section class="mt-30 px-6 max-w-6xl mx-auto">
                 <div class="flex flex-col md:flex-row justify-between items-center mb-10">
-                    <p class="text-gray-600 text-center md:text-left">Choose from 500+ online video courses with new
-                        additions published every month.</p>
-                    <button
-                        class="bg-blue-400 text-white px-5 py-2.5 rounded-4xl text-sm font-semibold hover:bg-blue-500 mt-4 md:mt-0">View
-                        More</button>
-
-                </div>
-            </div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
-                <div class="bg-white rounded-xl shadow-md overflow-hidden flex flex-col hover:shadow-lg transition">
-                    <div class="bg-gray-200 flex justify-center items-center shadow-md">
-                        <img src="assets/images/ui.png" alt="" class="w-full h-[200px]">
+                    <h2 class="font-bold text-4xl text-center md:text-left text-slate-900 leading-snug">
+                        What our Clients <br> are Saying
+                    </h2>
+                    <div class="flex gap-3 mt-4 md:mt-0">
+                        <i
+                            class="fa-solid fa-square-caret-left text-4xl text-blue-500 cursor-pointer hover:text-blue-600 shadow-md  "></i>
+                        <i
+                            class="fa-solid fa-square-caret-right text-4xl text-blue-500 cursor-pointer hover:text-blue-600 shadow-md "></i>
                     </div>
-                    <div class="p-6 flex-1 flex flex-col justify-between">
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div
+                        class="bg-white rounded-xl shadow-md p-6 relative flex flex-col justify-between hover:shadow-lg ">
+                        <i
+                            class="fa-solid fa-quote-right text-amber-400 text-4xl absolute top-6 right-6 opacity-90"></i>
+
                         <div>
-                            <p class="text-sm text-gray-500">UI/UX Courses</p>
-                            <h3 class="font-bold text-lg text-slate-800 mb-2"> courseFigma training for beginner to pro
-                            </h3>
-                            <p class="text-[12px] text-gray-600"> 9h 20min . 14 Lessons</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="bg-white rounded-xl shadow-md overflow-hidden flex flex-col hover:shadow-lg transition">
-                    <div class="bg-gray-200 flex justify-center items-center shadow-md">
-                        <img src="assets/images/coding.jfif" alt="" class="w-full h-[200px]">
-                    </div>
-                    <div class="p-6 flex-1 flex flex-col justify-between">
-                        <div>
-                            <p class="text-sm text-gray-500">UI/UX Courses</p>
-                            <h3 class="font-bold text-lg text-slate-800 mb-2"> courseFigma training for beginner to pro
-                            </h3>
-                            <p class="text-[12px] text-gray-600"> 9h 20min . 14 Lessons</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="bg-white rounded-xl shadow-md overflow-hidden flex flex-col hover:shadow-lg transition">
-                    <div class="bg-gray-200 flex justify-center items-center shadow-md">
-                        <img src="assets/images/digital.jfif" alt="" class="w-full h-[200px] ">
-                    </div>
-                    <div class="p-6 flex-1 flex flex-col justify-between">
-                        <div>
-                            <p class="text-sm text-gray-500">UI/UX Courses</p>
-                            <h3 class="font-bold text-lg text-slate-800 mb-2"> courseFigma training for beginner to pro
-                            </h3>
-                            <p class="text-[12px] text-gray-600"> 9h 20min . 14 Lessons</p>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-
-        </section>
-        <!-- client review -->
-
-        <section class="mt-10 px-6 max-w-6xl mx-auto">
-            <div class="flex flex-col md:flex-row justify-between items-center mb-10">
-                <h2 class="font-bold text-3xl text-center md:text-left text-slate-900 leading-snug">
-                    What our Clients <br> are Saying
-                </h2>
-                <div class="flex gap-3 mt-4 md:mt-0">
-                    <i
-                        class="fa-solid fa-square-caret-left text-4xl text-blue-500 cursor-pointer hover:text-blue-600 transition"></i>
-                    <i
-                        class="fa-solid fa-square-caret-right text-4xl text-blue-500 cursor-pointer hover:text-blue-600 transition"></i>
-                </div>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <div
-                    class="bg-white rounded-xl shadow-md p-6 relative flex flex-col justify-between hover:shadow-lg transition">
-                    <i class="fa-solid fa-quote-right text-amber-400 text-4xl absolute top-6 right-6 opacity-90"></i>
-
-                    <div>
-                        <div class="flex items-center gap-3 mb-4">
-                            <img src="assets/images/profile.png" alt="Alex Goncharov"
-                                class="w-[50px] h-[50px] rounded-full object-cover">
-                            <div>
-                                <p class="font-bold text-gray-900 text-sm">Alex Goncharov</p>
-                                <p class="text-gray-500 text-[12px]">Los Angeles, CA</p>
+                            <div class="flex items-center gap-3 mb-4">
+                                <img src="assets/images/profile.png" alt="Alex Goncharov"
+                                    class="w-[50px] h-[50px] rounded-full object-cover">
+                                <div>
+                                    <p class="font-bold text-gray-900 text-sm">Alex Goncharov</p>
+                                    <p class="text-gray-500 text-[12px]">Los Angeles, CA</p>
+                                </div>
                             </div>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                Easy secure access to digital should the status in the education. Easy secure access to.
+                                One
+                                of the advantages of online learning at home is that the learing process.
+                            </p>
                         </div>
-                        <p class="text-gray-600 text-sm leading-relaxed">
-                            Easy secure access to digital should the status in the education. Easy secure access to. One
-                            of the advantages of online learning at home is that the learing process.
-                        </p>
                     </div>
-                </div>
 
-                <div
-                    class="bg-white rounded-xl shadow-md p-6 relative flex flex-col justify-between hover:shadow-lg transition">
-                    <i class="fa-solid fa-quote-right text-amber-400 text-4xl absolute top-6 right-6 opacity-90"></i>
-                    <div>
-                        <div class="flex items-center gap-3 mb-4">
-                            <img src="assets/images/profile.png" alt="Andrew Smith"
-                                class="w-[50px] h-[50px] rounded-full object-cover">
-                            <div>
-                                <p class="font-bold text-gray-900 text-sm">Andrew Smith</p>
-                                <p class="text-gray-500 text-[12px]">Fort Mills, SC</p>
+                    <div
+                        class="bg-white rounded-xl shadow-md p-6 relative flex flex-col justify-between hover:shadow-lg ">
+                        <i
+                            class="fa-solid fa-quote-right text-amber-400 text-4xl absolute top-6 right-6 opacity-90"></i>
+                        <div>
+                            <div class="flex items-center gap-3 mb-4">
+                                <img src="assets/images/profile.png" alt="Andrew Smith"
+                                    class="w-[50px] h-[50px] rounded-full object-cover">
+                                <div>
+                                    <p class="font-bold text-gray-900 text-sm">Andrew Smith</p>
+                                    <p class="text-gray-500 text-[12px]">Fort Mills, SC</p>
+                                </div>
                             </div>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                Easy secure access to digital should the status in the education. Easy secure access to.
+                                One
+                                of the advantages of online learning at home is that the learing process.
+                            </p>
                         </div>
-                        <p class="text-gray-600 text-sm leading-relaxed">
-                            Easy secure access to digital should the status in the education. Easy secure access to. One
-                            of the advantages of online learning at home is that the learing process.
+                    </div>
+
+
+                </div>
+            </section>
+
+            <!-- newsletter section -->
+            <section class="mt-30 py-12 px-6 max-w-6xl mx-auto">
+                <div class="relative overflow-hidden rounded-3xl p-8 sm:p-12 text-center text-white shadow-lg">
+                    <!-- Backgroundimg-->
+                    <img src="assets/images/newsletter-img.webp" alt="Newsletter bg"
+                        class="absolute inset-0 w-full h-full object-cover -z-20">
+                    <!-- bg-color-->
+                    <div class="absolute inset-0 bg-blue-500/85 -z-10"></div>
+
+                    <div class="relative z-10">
+                        <h2 class="font-bold text-4xl mb-3">
+                            Subscribe Us To Newsletter
+                        </h2>
+                        <p class="text-xs sm:text-sm text-blue-100 max-w-md mx-auto mb-8">
+                            Stat updated with our educational news. We promise not to spam mail update. Subscribe now
                         </p>
+                        <div
+                            class="flex flex-col sm:flex-row items-center justify-center md:bg-white rounded-full shadow-lg md:shadow-zinc-600 max-w-sm mx-auto gap-2">
+                            <input type="email" placeholder="Enter your email"
+                                class="w-full bg-white px-6 py-2.5 text-gray-800 text-sm outline-none bg-transparent rounded-full shadow-md shadow-zinc-600 md:shadow-none">
+                            <button type="button"
+                                class="w-full md:w-[150px] bg-amber-400 hover:bg-amber-500 text-white font-semibold px-6 py-2.5 rounded-full text-sm shadow-md shadow-zinc-600">
+                                Send
+                            </button>
+                        </div>
+
                     </div>
                 </div>
-
-
-            </div>
-        </section>
-
-        <!-- newsletter section -->
-        <section class="py-12 px-6">
-            <div class="max-w-4xl mx-auto bg-blue-500 rounded-3xl p-8 sm:p-12 text-center text-white shadow-lg">
-                <h2 class="font-bold text-2xl sm:text-3xl mb-3">
-                    Subscribe Us To Newsletter
-                </h2>
-                <p class="text-xs sm:text-sm text-blue-100 max-w-md mx-auto mb-8">
-                    Stay updated with our educational news. We promise not to spam mail update. Subscribe now
-                </p>
-                <div
-                    class="flex flex-col sm:flex-row items-center justify-center md:bg-white rounded-full shadow-lg max-w-md mx-auto gap-2">
-                    <input type="email" placeholder="Enter your email"
-                        class="w-full bg-white px-6 py-2.5  text-gray-800 text-sm outline-none bg-transparent rounded-full">
-                    <button type="button"
-                        class="w-full md:w-[150px] bg-amber-400 hover:bg-amber-500 text-white font-semibold px-6 py-2.5 rounded-full text-sm">
-                        Send
-                    </button>
-                </div>
-
-            </div>
-        </section>
-    </main>
+            </section>
+        </main>
+    </div>
     <!-- footer Section -->
     <footer class="bg-white shadow-sm p-5 px-10 md:px-20">
 
         <div class="grid grid-cols gap-2">
             <div class="grid grid-cols md:grid-cols-2 lg:grid-cols-4 gap-2 md:px-[5%]">
                 <div class="grid grid-cols gap-2">
-                    <div>
-                        <h2 class="font-bold text-xl text-cyan-600">Edu<span class="text-amber-400">com</span></h2>
-                        <p class="text-slate-600">A solution for easy and flexible online learning. Ypu can stydudy
-                            anyhere through this platform.
-                    </div>
+                    <h2 class="font-bold text-2xl text-cyan-600 text-shadow-sm text-shadow-cyan-300">Edu<span class="text-amber-400">com</span></h2>
+                    <p class="text-slate-600">A solution for easy and flexible online learning. Ypu can stydudy
+                        anyhere through this platform.
                 </div>
 
                 <div class="grid md:justify-center">
@@ -424,22 +449,21 @@
 
             <div class="pt-2 flex gap-4 justify-center md:justify-start md:px-[5%]">
                 <a href="#" aria-label="LinkedIn"
-                    class="w-10 h-10 rounded-full bg-white shadow flex items-center justify-center text-cyan-600 hover:bg-cytext-cyan-600 hover:text-white transition">
+                    class="w-10 h-10 rounded-full bg-white shadow flex items-center justify-center text-cyan-600 hover:bg-cytext-cyan-600 hover:text-white ">
                     <i class="fa-brands fa-linkedin-in text-lg"></i>
                 </a>
                 <a href="#" aria-label="GitHub"
-                    class="w-10 h-10 rounded-full bg-white shadow flex items-center justify-center text-cyan-600 hover:bg-cytext-cyan-600 hover:text-white transition">
+                    class="w-10 h-10 rounded-full bg-white shadow flex items-center justify-center text-cyan-600 hover:bg-cytext-cyan-600 hover:text-white ">
                     <i class="fa-brands fa-github text-lg"></i>
                 </a>
                 <a href="#" aria-label="Facebook"
-                    class="w-10 h-10 rounded-full bg-white shadow flex items-center justify-center text-cyan-600 hover:bg-cytext-cyan-600 hover:text-white transition">
+                    class="w-10 h-10 rounded-full bg-white shadow flex items-center justify-center text-cyan-600 hover:bg-cytext-cyan-600 hover:text-white ">
                     <i class="fa-brands fa-facebook-f text-lg"></i>
                 </a>
 
             </div>
         </div>
     </footer>
-
 
 
 
